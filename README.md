@@ -10,7 +10,7 @@ The ZuvoSign API as a Postman collection, made from the OpenAPI document, with t
 
 ## Use it
 
-1. Make a test key in ZuvoSign, Developers, API keys (it starts with `zs_test_`). Test mode emails nobody.
+1. Make a test key in ZuvoSign, Developers, API keys (it starts with `zs_test_`), with every permission. Test mode emails nobody.
 2. In Postman: Import, then the collection and the environment. Pick the environment "ZuvoSign" at the top right.
 3. Paste the key into the environment's `api_key` (a secret variable). Never put a key in the collection.
 4. Open "Run in order" and run the folder. Every request should pass its tests.
@@ -18,7 +18,7 @@ The ZuvoSign API as a Postman collection, made from the OpenAPI document, with t
 From the command line with Newman:
 
 ```
-newman run collection/zuvosign.postman_collection.json -e environments/zuvosign.postman_environment.json \
+npx newman@6.2.3 run collection/zuvosign.postman_collection.json -e environments/zuvosign.postman_environment.json \
   --env-var "api_key=$ZUVOSIGN_API_KEY" --folder "Run in order"
 ```
 

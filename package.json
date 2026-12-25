@@ -7,11 +7,10 @@
   "scripts": {
     "generate": "node scripts/generate.mjs",
     "check": "node scripts/generate.mjs --check && node --test test/*.test.mjs",
-    "run:local": "newman run collection/zuvosign.postman_collection.json -e environments/zuvosign-local.postman_environment.json --folder \"Run in order\""
+    "run:local": "npx --yes newman@6.2.3 run collection/zuvosign.postman_collection.json -e environments/zuvosign-local.postman_environment.json --folder \"Run in order\""
   },
   "devDependencies": {
-    "newman": "6.2.3",
-    "ajv": "8.17.1",
+    "ajv": "8.20.0",
     "ajv-draft-04": "1.0.0"
   }
 }

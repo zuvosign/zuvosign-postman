@@ -1574,7 +1574,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "400 The request is wrong: error",
@@ -1673,6 +1673,42 @@
                   "key": "created_before",
                   "value": "2027-01-15T09:30:00Z",
                   "disabled": true
+                },
+                {
+                  "key": "label",
+                  "value": "Client",
+                  "disabled": true,
+                  "description": "Only envelopes with this label (lbl_...), or \"none\" for envelopes without a label. Turned on per account."
+                },
+                {
+                  "key": "sent_after",
+                  "value": "2027-01-15T09:30:00Z",
+                  "disabled": true,
+                  "description": "Sent at or after this time. Turned on per account."
+                },
+                {
+                  "key": "sent_before",
+                  "value": "2027-01-15T09:30:00Z",
+                  "disabled": true,
+                  "description": "Sent before this time. Turned on per account."
+                },
+                {
+                  "key": "completed_after",
+                  "value": "2027-01-15T09:30:00Z",
+                  "disabled": true,
+                  "description": "Completed at or after this time. Turned on per account."
+                },
+                {
+                  "key": "completed_before",
+                  "value": "2027-01-15T09:30:00Z",
+                  "disabled": true,
+                  "description": "Completed before this time. Turned on per account."
+                },
+                {
+                  "key": "person",
+                  "value": "person",
+                  "disabled": true,
+                  "description": "A recipient's name or email address, or part of it. Turned on per account."
                 }
               ]
             },
@@ -1723,6 +1759,42 @@
                       "key": "created_before",
                       "value": "2027-01-15T09:30:00Z",
                       "disabled": true
+                    },
+                    {
+                      "key": "label",
+                      "value": "Client",
+                      "disabled": true,
+                      "description": "Only envelopes with this label (lbl_...), or \"none\" for envelopes without a label. Turned on per account."
+                    },
+                    {
+                      "key": "sent_after",
+                      "value": "2027-01-15T09:30:00Z",
+                      "disabled": true,
+                      "description": "Sent at or after this time. Turned on per account."
+                    },
+                    {
+                      "key": "sent_before",
+                      "value": "2027-01-15T09:30:00Z",
+                      "disabled": true,
+                      "description": "Sent before this time. Turned on per account."
+                    },
+                    {
+                      "key": "completed_after",
+                      "value": "2027-01-15T09:30:00Z",
+                      "disabled": true,
+                      "description": "Completed at or after this time. Turned on per account."
+                    },
+                    {
+                      "key": "completed_before",
+                      "value": "2027-01-15T09:30:00Z",
+                      "disabled": true,
+                      "description": "Completed before this time. Turned on per account."
+                    },
+                    {
+                      "key": "person",
+                      "value": "person",
+                      "disabled": true,
+                      "description": "A recipient's name or email address, or part of it. Turned on per account."
                     }
                   ]
                 },
@@ -1745,7 +1817,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"object\": \"list\",\n  \"data\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"envelope\",\n      \"mode\": \"test\",\n      \"title\": \"Service agreement for Northwind Studio\",\n      \"status\": \"draft\",\n      \"held\": false,\n      \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n      \"sequential\": false,\n      \"expires_in_days\": 0,\n      \"reminder_days\": [\n        0\n      ],\n      \"created_at\": \"2027-01-15T09:30:00Z\",\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"expires_at\": \"2027-01-15T09:30:00Z\",\n      \"completed_at\": \"2027-01-15T09:30:00Z\",\n      \"void_reason\": \"void_reason\",\n      \"sealed\": false,\n      \"external_id\": \"NW-2027-014\",\n      \"metadata\": {\n        \"key\": \"value\"\n      },\n      \"documents\": [\n        {\n          \"index\": 0,\n          \"file_name\": \"service-agreement.pdf\",\n          \"page_count\": 1,\n          \"page_sizes\": [\n            [\n              0\n            ]\n          ],\n          \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n          \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n          \"signed_available\": false\n        }\n      ],\n      \"recipients\": [\n        {\n          \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n          \"object\": \"recipient\",\n          \"name\": \"Lena Ortiz\",\n          \"email\": \"lena.ortiz@example.com\",\n          \"role\": \"signer\",\n          \"order\": 0,\n          \"status\": \"waiting\",\n          \"delivery\": \"email\",\n          \"language\": \"language\",\n          \"is_turn\": false,\n          \"sent_at\": \"2027-01-15T09:30:00Z\",\n          \"viewed_at\": \"2027-01-15T09:30:00Z\",\n          \"signed_at\": \"2027-01-15T09:30:00Z\",\n          \"declined_at\": \"2027-01-15T09:30:00Z\",\n          \"decline_reason\": \"decline_reason\",\n          \"delivery_problem\": \"delivery_problem\"\n        }\n      ],\n      \"fields\": [\n        {\n          \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n          \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n          \"type\": \"invalid_request_error\",\n          \"document\": 0,\n          \"page\": 1,\n          \"x\": 0,\n          \"y\": 0,\n          \"width\": 0,\n          \"height\": 0,\n          \"required\": false,\n          \"label\": \"Client\",\n          \"filled\": false\n        }\n      ]\n    }\n  ],\n  \"has_more\": false,\n  \"next_cursor\": \"next_cursor\"\n}"
+              "body": "{\n  \"object\": \"list\",\n  \"data\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"envelope\",\n      \"mode\": \"test\",\n      \"title\": \"Service agreement for Northwind Studio\",\n      \"status\": \"draft\",\n      \"held\": false,\n      \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n      \"sequential\": false,\n      \"expires_in_days\": 0,\n      \"reminder_days\": [\n        0\n      ],\n      \"notify\": \"each\",\n      \"expiry_warning_days\": 0,\n      \"reminder_hour\": 0,\n      \"created_at\": \"2027-01-15T09:30:00Z\",\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"expires_at\": \"2027-01-15T09:30:00Z\",\n      \"completed_at\": \"2027-01-15T09:30:00Z\",\n      \"void_reason\": \"void_reason\",\n      \"sealed\": false,\n      \"external_id\": \"NW-2027-014\",\n      \"metadata\": {\n        \"key\": \"value\"\n      },\n      \"documents\": [\n        {\n          \"index\": 0,\n          \"file_name\": \"service-agreement.pdf\",\n          \"page_count\": 1,\n          \"page_sizes\": [\n            [\n              0\n            ]\n          ],\n          \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n          \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n          \"signed_available\": false,\n          \"certificate_number\": \"certificate_number\"\n        }\n      ],\n      \"signed_with_signers\": false,\n      \"recipients\": [\n        {\n          \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n          \"object\": \"recipient\",\n          \"name\": \"Lena Ortiz\",\n          \"email\": \"lena.ortiz@example.com\",\n          \"role\": \"signer\",\n          \"order\": 0,\n          \"status\": \"waiting\",\n          \"delivery\": \"email\",\n          \"language\": \"language\",\n          \"is_turn\": false,\n          \"sent_at\": \"2027-01-15T09:30:00Z\",\n          \"viewed_at\": \"2027-01-15T09:30:00Z\",\n          \"signed_at\": \"2027-01-15T09:30:00Z\",\n          \"declined_at\": \"2027-01-15T09:30:00Z\",\n          \"decline_reason\": \"decline_reason\",\n          \"delivery_problem\": \"delivery_problem\"\n        }\n      ],\n      \"fields\": [\n        {\n          \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n          \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n          \"type\": \"invalid_request_error\",\n          \"document\": 0,\n          \"page\": 1,\n          \"x\": 0,\n          \"y\": 0,\n          \"width\": 0,\n          \"height\": 0,\n          \"required\": false,\n          \"label\": \"Client\",\n          \"filled\": false\n        }\n      ],\n      \"labels\": [\n        {\n          \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n          \"name\": \"Lena Ortiz\",\n          \"color\": \"color\"\n        }\n      ]\n    }\n  ],\n  \"has_more\": false,\n  \"next_cursor\": \"next_cursor\"\n}"
             },
             {
               "name": "400 The request is wrong: error",
@@ -1791,6 +1863,42 @@
                       "key": "created_before",
                       "value": "2027-01-15T09:30:00Z",
                       "disabled": true
+                    },
+                    {
+                      "key": "label",
+                      "value": "Client",
+                      "disabled": true,
+                      "description": "Only envelopes with this label (lbl_...), or \"none\" for envelopes without a label. Turned on per account."
+                    },
+                    {
+                      "key": "sent_after",
+                      "value": "2027-01-15T09:30:00Z",
+                      "disabled": true,
+                      "description": "Sent at or after this time. Turned on per account."
+                    },
+                    {
+                      "key": "sent_before",
+                      "value": "2027-01-15T09:30:00Z",
+                      "disabled": true,
+                      "description": "Sent before this time. Turned on per account."
+                    },
+                    {
+                      "key": "completed_after",
+                      "value": "2027-01-15T09:30:00Z",
+                      "disabled": true,
+                      "description": "Completed at or after this time. Turned on per account."
+                    },
+                    {
+                      "key": "completed_before",
+                      "value": "2027-01-15T09:30:00Z",
+                      "disabled": true,
+                      "description": "Completed before this time. Turned on per account."
+                    },
+                    {
+                      "key": "person",
+                      "value": "person",
+                      "disabled": true,
+                      "description": "A recipient's name or email address, or part of it. Turned on per account."
                     }
                   ]
                 },
@@ -1867,7 +1975,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -1996,7 +2104,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -2255,7 +2363,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -2382,7 +2490,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -2495,7 +2603,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -2633,7 +2741,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -2784,7 +2892,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -2935,7 +3043,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -3060,7 +3168,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -3427,7 +3535,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -3580,7 +3688,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -3708,7 +3816,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -3851,7 +3959,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -4009,7 +4117,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -4164,7 +4272,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -4808,7 +4916,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false\n    }\n  ],\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -7782,6 +7890,652 @@
                 }
               ],
               "body": "{\n  \"error\": {\n    \"type\": \"invalid_request_error\",\n    \"code\": \"parameter_invalid\",\n    \"message\": \"title: String must contain at least 1 character(s)\",\n    \"param\": \"title\",\n    \"request_id\": \"req_7Qk2pX9mLs4dWb1nZt8v\",\n    \"doc_url\": \"https://zuvosign.com/developers/docs/errors\"\n  }\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Labels",
+      "item": [
+        {
+          "name": "List your labels",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/v1/labels",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v1",
+                "labels"
+              ]
+            },
+            "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+          },
+          "response": [
+            {
+              "name": "200 Every label of your account (or of your team, which shares them), by name. At most 100",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/v1/labels",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "labels"
+                  ]
+                },
+                "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Request-Id",
+                  "value": "req_7Qk2pX9mLs4dWb1nZt8v"
+                },
+                {
+                  "key": "ZuvoSign-Mode",
+                  "value": "test"
+                }
+              ],
+              "body": "{\n  \"object\": \"list\",\n  \"data\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"label\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"gray\",\n      \"envelopes\": 0\n    }\n  ],\n  \"has_more\": false,\n  \"next_cursor\": \"next_cursor\"\n}"
+            },
+            {
+              "name": "404 No object has that id in this mode",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/v1/labels",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "labels"
+                  ]
+                },
+                "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+              },
+              "status": "Error",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Request-Id",
+                  "value": "req_7Qk2pX9mLs4dWb1nZt8v"
+                }
+              ],
+              "body": "{\n  \"error\": {\n    \"type\": \"invalid_request_error\",\n    \"code\": \"resource_missing\",\n    \"message\": \"No envelope with that id in test mode.\",\n    \"param\": \"id\",\n    \"request_id\": \"req_7Qk2pX9mLs4dWb1nZt8v\",\n    \"doc_url\": \"https://zuvosign.com/developers/docs/errors\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Make a label",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Idempotency-Key",
+                "value": "{{$guid}}",
+                "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/v1/labels",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v1",
+                "labels"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Lena Ortiz\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+          },
+          "response": [
+            {
+              "name": "201 The new label",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}",
+                    "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/v1/labels",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "labels"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"name\": \"Lena Ortiz\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Request-Id",
+                  "value": "req_7Qk2pX9mLs4dWb1nZt8v"
+                },
+                {
+                  "key": "ZuvoSign-Mode",
+                  "value": "test"
+                }
+              ],
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"label\",\n  \"name\": \"Lena Ortiz\",\n  \"color\": \"gray\",\n  \"envelopes\": 0\n}"
+            },
+            {
+              "name": "404 No object has that id in this mode",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}",
+                    "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/v1/labels",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "labels"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"name\": \"Lena Ortiz\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+              },
+              "status": "Error",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Request-Id",
+                  "value": "req_7Qk2pX9mLs4dWb1nZt8v"
+                }
+              ],
+              "body": "{\n  \"error\": {\n    \"type\": \"invalid_request_error\",\n    \"code\": \"resource_missing\",\n    \"message\": \"No envelope with that id in test mode.\",\n    \"param\": \"id\",\n    \"request_id\": \"req_7Qk2pX9mLs4dWb1nZt8v\",\n    \"doc_url\": \"https://zuvosign.com/developers/docs/errors\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Rename or recolour a label",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Idempotency-Key",
+                "value": "{{$guid}}",
+                "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/v1/labels/{{id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v1",
+                "labels",
+                "{{id}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Lena Ortiz\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+          },
+          "response": [
+            {
+              "name": "200 The label",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}",
+                    "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/v1/labels/{{id}}",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "labels",
+                    "{{id}}"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"name\": \"Lena Ortiz\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Request-Id",
+                  "value": "req_7Qk2pX9mLs4dWb1nZt8v"
+                },
+                {
+                  "key": "ZuvoSign-Mode",
+                  "value": "test"
+                }
+              ],
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"label\",\n  \"name\": \"Lena Ortiz\",\n  \"color\": \"gray\",\n  \"envelopes\": 0\n}"
+            },
+            {
+              "name": "404 No object has that id in this mode",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}",
+                    "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/v1/labels/{{id}}",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "labels",
+                    "{{id}}"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"name\": \"Lena Ortiz\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+              },
+              "status": "Error",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Request-Id",
+                  "value": "req_7Qk2pX9mLs4dWb1nZt8v"
+                }
+              ],
+              "body": "{\n  \"error\": {\n    \"type\": \"invalid_request_error\",\n    \"code\": \"resource_missing\",\n    \"message\": \"No envelope with that id in test mode.\",\n    \"param\": \"id\",\n    \"request_id\": \"req_7Qk2pX9mLs4dWb1nZt8v\",\n    \"doc_url\": \"https://zuvosign.com/developers/docs/errors\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete a label (it comes off every envelope; no envelope is deleted)",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Idempotency-Key",
+                "value": "{{$guid}}",
+                "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/v1/labels/{{id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v1",
+                "labels",
+                "{{id}}"
+              ]
+            },
+            "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+          },
+          "response": [
+            {
+              "name": "200 { id, object: \"label\", deleted: true }",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}",
+                    "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/v1/labels/{{id}}",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "labels",
+                    "{{id}}"
+                  ]
+                },
+                "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Request-Id",
+                  "value": "req_7Qk2pX9mLs4dWb1nZt8v"
+                },
+                {
+                  "key": "ZuvoSign-Mode",
+                  "value": "test"
+                }
+              ],
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"label\",\n  \"deleted\": true\n}"
+            },
+            {
+              "name": "404 No object has that id in this mode",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}",
+                    "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/v1/labels/{{id}}",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "labels",
+                    "{{id}}"
+                  ]
+                },
+                "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+              },
+              "status": "Error",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Request-Id",
+                  "value": "req_7Qk2pX9mLs4dWb1nZt8v"
+                }
+              ],
+              "body": "{\n  \"error\": {\n    \"type\": \"invalid_request_error\",\n    \"code\": \"resource_missing\",\n    \"message\": \"No envelope with that id in test mode.\",\n    \"param\": \"id\",\n    \"request_id\": \"req_7Qk2pX9mLs4dWb1nZt8v\",\n    \"doc_url\": \"https://zuvosign.com/developers/docs/errors\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Put labels on an envelope or take them off",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Idempotency-Key",
+                "value": "{{$guid}}",
+                "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/v1/envelopes/{{envelope_id}}/labels",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v1",
+                "envelopes",
+                "{{envelope_id}}",
+                "labels"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+          },
+          "response": [
+            {
+              "name": "200 The envelope, with its labels",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}",
+                    "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/v1/envelopes/{{envelope_id}}/labels",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "envelopes",
+                    "{{envelope_id}}",
+                    "labels"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Request-Id",
+                  "value": "req_7Qk2pX9mLs4dWb1nZt8v"
+                },
+                {
+                  "key": "ZuvoSign-Mode",
+                  "value": "test"
+                }
+              ],
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"envelope\",\n  \"mode\": \"test\",\n  \"title\": \"Service agreement for Northwind Studio\",\n  \"status\": \"draft\",\n  \"held\": false,\n  \"scheduled_at\": \"2027-01-15T09:30:00Z\",\n  \"sequential\": false,\n  \"expires_in_days\": 0,\n  \"reminder_days\": [\n    0\n  ],\n  \"notify\": \"each\",\n  \"expiry_warning_days\": 0,\n  \"reminder_hour\": 0,\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"sent_at\": \"2027-01-15T09:30:00Z\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\",\n  \"completed_at\": \"2027-01-15T09:30:00Z\",\n  \"void_reason\": \"void_reason\",\n  \"sealed\": false,\n  \"external_id\": \"NW-2027-014\",\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"documents\": [\n    {\n      \"index\": 0,\n      \"file_name\": \"service-agreement.pdf\",\n      \"page_count\": 1,\n      \"page_sizes\": [\n        [\n          0\n        ]\n      ],\n      \"sha256\": \"5d5b09f6dcb2d53a5fffc60c4ac0d55fabdf556069d6631545f42aa6e3500f2e\",\n      \"signed_sha256\": \"17f39168389008978d7f1212b89e6d09769483e96866f1ca31cda48ced5f7e4e\",\n      \"signed_available\": false,\n      \"certificate_number\": \"certificate_number\"\n    }\n  ],\n  \"signed_with_signers\": false,\n  \"recipients\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"recipient\",\n      \"name\": \"Lena Ortiz\",\n      \"email\": \"lena.ortiz@example.com\",\n      \"role\": \"signer\",\n      \"order\": 0,\n      \"status\": \"waiting\",\n      \"delivery\": \"email\",\n      \"language\": \"language\",\n      \"is_turn\": false,\n      \"sent_at\": \"2027-01-15T09:30:00Z\",\n      \"viewed_at\": \"2027-01-15T09:30:00Z\",\n      \"signed_at\": \"2027-01-15T09:30:00Z\",\n      \"declined_at\": \"2027-01-15T09:30:00Z\",\n      \"decline_reason\": \"decline_reason\",\n      \"delivery_problem\": \"delivery_problem\"\n    }\n  ],\n  \"fields\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"recipient_id\": \"rcp_eccf3bc02ca8717f87d3704992d2dab6\",\n      \"type\": \"invalid_request_error\",\n      \"document\": 0,\n      \"page\": 1,\n      \"x\": 0,\n      \"y\": 0,\n      \"width\": 0,\n      \"height\": 0,\n      \"required\": false,\n      \"label\": \"Client\",\n      \"filled\": false\n    }\n  ],\n  \"labels\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"name\": \"Lena Ortiz\",\n      \"color\": \"color\"\n    }\n  ]\n}"
+            },
+            {
+              "name": "404 No object has that id in this mode",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}",
+                    "description": "Makes a retry safe: the same key and body give the stored answer for 24 hours."
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/v1/envelopes/{{envelope_id}}/labels",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "envelopes",
+                    "{{envelope_id}}",
+                    "labels"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "description": "Turned on per account. Until it is on for your account, this answers 404 like an unknown path.\n\nTurned on per account: ask us if you need it."
+              },
+              "status": "Error",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Request-Id",
+                  "value": "req_7Qk2pX9mLs4dWb1nZt8v"
+                }
+              ],
+              "body": "{\n  \"error\": {\n    \"type\": \"invalid_request_error\",\n    \"code\": \"resource_missing\",\n    \"message\": \"No envelope with that id in test mode.\",\n    \"param\": \"id\",\n    \"request_id\": \"req_7Qk2pX9mLs4dWb1nZt8v\",\n    \"doc_url\": \"https://zuvosign.com/developers/docs/errors\"\n  }\n}"
             }
           ]
         }
