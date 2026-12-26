@@ -1164,7 +1164,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"url\": \"https://hooks.example.com/zuvosign\",\n  \"events\": [\n    \"envelope.completed\",\n    \"envelope.declined\"\n  ],\n  \"description\": \"Orders system\"\n}",
+              "raw": "{\n  \"url\": \"https://example.com/zuvosign\",\n  \"events\": [\n    \"envelope.completed\",\n    \"envelope.declined\"\n  ],\n  \"description\": \"Orders system\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -4434,7 +4434,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"object\": \"embedded_signing\",\n  \"url\": \"https://hooks.example.com/zuvosign\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\"\n}"
+              "body": "{\n  \"object\": \"embedded_signing\",\n  \"url\": \"https://example.com/zuvosign\",\n  \"expires_at\": \"2027-01-15T09:30:00Z\"\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -5218,7 +5218,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"share_link\",\n  \"url\": \"https://hooks.example.com/zuvosign\",\n  \"status\": \"status\",\n  \"max_responses\": 0\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"share_link\",\n  \"url\": \"https://example.com/zuvosign\",\n  \"status\": \"status\",\n  \"max_responses\": 0\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -5596,7 +5596,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"url\": \"https://hooks.example.com/zuvosign\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"description\": \"Orders system\"\n}",
+              "raw": "{\n  \"url\": \"https://example.com/zuvosign\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"description\": \"Orders system\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -5633,7 +5633,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"url\": \"https://hooks.example.com/zuvosign\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"description\": \"Orders system\"\n}",
+                  "raw": "{\n  \"url\": \"https://example.com/zuvosign\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"description\": \"Orders system\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -5659,7 +5659,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"webhook_endpoint\",\n  \"mode\": \"test\",\n  \"url\": \"https://hooks.example.com/zuvosign\",\n  \"description\": \"Orders system\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"enabled\": false,\n  \"disabled_reason\": \"disabled_reason\",\n  \"secret_rolling_until\": \"secret_rolling_until\",\n  \"last_success_at\": \"2027-01-15T09:30:00Z\",\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"secret\": \"secret\"\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"webhook_endpoint\",\n  \"mode\": \"test\",\n  \"url\": \"https://example.com/zuvosign\",\n  \"description\": \"Orders system\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"enabled\": false,\n  \"disabled_reason\": \"disabled_reason\",\n  \"secret_rolling_until\": \"secret_rolling_until\",\n  \"last_success_at\": \"2027-01-15T09:30:00Z\",\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"secret\": \"secret\"\n}"
             },
             {
               "name": "400 The request is wrong: error",
@@ -5688,7 +5688,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"url\": \"https://hooks.example.com/zuvosign\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"description\": \"Orders system\"\n}",
+                  "raw": "{\n  \"url\": \"https://example.com/zuvosign\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"description\": \"Orders system\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -5766,7 +5766,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"object\": \"list\",\n  \"data\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"webhook_endpoint\",\n      \"mode\": \"test\",\n      \"url\": \"https://hooks.example.com/zuvosign\",\n      \"description\": \"Orders system\",\n      \"events\": [\n        \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n      ],\n      \"enabled\": false,\n      \"disabled_reason\": \"disabled_reason\",\n      \"secret_rolling_until\": \"secret_rolling_until\",\n      \"last_success_at\": \"2027-01-15T09:30:00Z\",\n      \"created_at\": \"2027-01-15T09:30:00Z\",\n      \"secret\": \"secret\"\n    }\n  ],\n  \"has_more\": false,\n  \"next_cursor\": \"next_cursor\"\n}"
+              "body": "{\n  \"object\": \"list\",\n  \"data\": [\n    {\n      \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n      \"object\": \"webhook_endpoint\",\n      \"mode\": \"test\",\n      \"url\": \"https://example.com/zuvosign\",\n      \"description\": \"Orders system\",\n      \"events\": [\n        \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n      ],\n      \"enabled\": false,\n      \"disabled_reason\": \"disabled_reason\",\n      \"secret_rolling_until\": \"secret_rolling_until\",\n      \"last_success_at\": \"2027-01-15T09:30:00Z\",\n      \"created_at\": \"2027-01-15T09:30:00Z\",\n      \"secret\": \"secret\"\n    }\n  ],\n  \"has_more\": false,\n  \"next_cursor\": \"next_cursor\"\n}"
             },
             {
               "name": "400 The request is wrong: error",
@@ -5856,7 +5856,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"webhook_endpoint\",\n  \"mode\": \"test\",\n  \"url\": \"https://hooks.example.com/zuvosign\",\n  \"description\": \"Orders system\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"enabled\": false,\n  \"disabled_reason\": \"disabled_reason\",\n  \"secret_rolling_until\": \"secret_rolling_until\",\n  \"last_success_at\": \"2027-01-15T09:30:00Z\",\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"secret\": \"secret\"\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"webhook_endpoint\",\n  \"mode\": \"test\",\n  \"url\": \"https://example.com/zuvosign\",\n  \"description\": \"Orders system\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"enabled\": false,\n  \"disabled_reason\": \"disabled_reason\",\n  \"secret_rolling_until\": \"secret_rolling_until\",\n  \"last_success_at\": \"2027-01-15T09:30:00Z\",\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"secret\": \"secret\"\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -5985,7 +5985,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"webhook_endpoint\",\n  \"mode\": \"test\",\n  \"url\": \"https://hooks.example.com/zuvosign\",\n  \"description\": \"Orders system\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"enabled\": false,\n  \"disabled_reason\": \"disabled_reason\",\n  \"secret_rolling_until\": \"secret_rolling_until\",\n  \"last_success_at\": \"2027-01-15T09:30:00Z\",\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"secret\": \"secret\"\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"webhook_endpoint\",\n  \"mode\": \"test\",\n  \"url\": \"https://example.com/zuvosign\",\n  \"description\": \"Orders system\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"enabled\": false,\n  \"disabled_reason\": \"disabled_reason\",\n  \"secret_rolling_until\": \"secret_rolling_until\",\n  \"last_success_at\": \"2027-01-15T09:30:00Z\",\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"secret\": \"secret\"\n}"
             },
             {
               "name": "404 No object has that id in this mode",
@@ -6244,7 +6244,7 @@
                   "value": "test"
                 }
               ],
-              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"webhook_endpoint\",\n  \"mode\": \"test\",\n  \"url\": \"https://hooks.example.com/zuvosign\",\n  \"description\": \"Orders system\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"enabled\": false,\n  \"disabled_reason\": \"disabled_reason\",\n  \"secret_rolling_until\": \"secret_rolling_until\",\n  \"last_success_at\": \"2027-01-15T09:30:00Z\",\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"secret\": \"secret\"\n}"
+              "body": "{\n  \"id\": \"env_a56145270ce6b3bebd1dd012b7394867\",\n  \"object\": \"webhook_endpoint\",\n  \"mode\": \"test\",\n  \"url\": \"https://example.com/zuvosign\",\n  \"description\": \"Orders system\",\n  \"events\": [\n    \"evt_b8e1f80bd70ae0784c7855a451731b74\"\n  ],\n  \"enabled\": false,\n  \"disabled_reason\": \"disabled_reason\",\n  \"secret_rolling_until\": \"secret_rolling_until\",\n  \"last_success_at\": \"2027-01-15T09:30:00Z\",\n  \"created_at\": \"2027-01-15T09:30:00Z\",\n  \"secret\": \"secret\"\n}"
             },
             {
               "name": "404 No object has that id in this mode",
